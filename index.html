@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rania | Web Developer & UI/UX Designer</title>
+  <meta name="description" content="Portfolio of Rania, a self-taught web developer and UI/UX designer based in Saudi Arabia.">
+  <meta name="theme-color" content="#28162E">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Rania | Web Developer & UI/UX Designer">
+  <meta property="og:description" content="Portfolio of Rania, a self-taught web developer and UI/UX designer based in Saudi Arabia.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rakkas&family=Lalezar&family=Londrina+Solid:wght@900&family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="chalk" x="-5%" y="-8%" width="110%" height="116%"><feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="5" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+  
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <a href="#hero" class="brand"><img src="images/wolf.webp" alt=""> <span class="brand-name">Rania</span></a>
+    <div class="nav-right">
+      <button class="lang-btn" id="langBtn" type="button" aria-label="التبديل إلى العربية">عربي</button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">
+      <span class="menu-label" id="menuLabel">Menu</span>
+      <span class="burger" aria-hidden="true"><i></i><i></i></span>
+    </button>
+    </div>
+  </header>
+
+  <!-- full-screen glass menu -->
+  <div class="menu" id="menu" aria-hidden="true">
+    <nav class="menu-links" aria-label="Main">
+      <a href="#projects"><small>01</small>Projects</a>
+      <a href="#about"><small>02</small>About</a>
+      <a href="#skills"><small>03</small>Skills</a>
+      <a href="#services"><small>04</small>Services</a>
+      <a href="#contact"><small>05</small>Contact</a>
+    </nav>
+    <div class="menu-foot">
+      <a href="mailto:raan.dev7@gmail.com">raan.dev7@gmail.com</a>
+      <span><a href="https://github.com/raandev7-run-it" target="_blank" rel="noopener">GitHub ↗</a> <a href="https://www.linkedin.com/in/rania-al-yatim-42b076452" target="_blank" rel="noopener">LinkedIn ↗</a></span>
+    </div>
+  </div>
+
+  <main>
+
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Creative Technologist</p>
+      <h1 aria-label="Rania">Rania</h1>
+      <p class="hero-role">Web Developer &amp; UI/UX Designer</p>
+      <p class="hero-desc">I turn ideas into functional, engaging websites with thoughtful design, responsive layouts, and clean code.</p>
+      <div class="buttons">
+        <a href="#projects" class="btn btn-solid">View projects</a>
+        <a href="#contact" class="btn btn-outline">Get in touch</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img src="images/peek.webp" alt="Illustration of Rania peeking over a laptop with a small wolf on the screen">
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <p class="label">01 / Selected work</p>
+    <h2>Projects</h2>
+    <p class="intro">A few websites and apps I designed and built while learning.</p>
+
+    <article class="project" id="p-nova">
+      <div class="gallery">
+        <div class="track">
+          <div class="slide"><img src="images/nova-1.jpg" alt="NOVA homepage with the price calculator" loading="lazy"></div>
+          <div class="slide"><img src="images/nova-2.jpg" alt="Services section" loading="lazy"></div>
+          <div class="slide"><img src="images/nova-3.jpg" alt="About section with the before and after slider" loading="lazy"></div>
+          <div class="slide"><img src="images/nova-4.jpg" alt="Customer reviews" loading="lazy"></div>
+          <div class="slide"><img src="images/nova-5.jpg" alt="Frequently asked questions" loading="lazy"></div>
+          <div class="slide phone"><img src="images/nova-6.jpg" alt="NOVA on a phone" loading="lazy"></div>
+        </div>
+        <button class="arrow prev" type="button" aria-label="Previous">←</button>
+        <button class="arrow next" type="button" aria-label="Next">→</button>
+        <div class="dots"></div>
+      </div>
+      <div class="info">
+        <p class="num">01 / 03</p>
+        <h3>Cleaning Company (NOVA)</h3>
+        <p class="type">Pilot project · UI/UX · Front-End · Arabic + English</p>
+        <p class="desc">A bilingual (Arabic / English) website for a fictional cleaning company, with a price calculator by rooms or area, a services section, a before/after slider, customer reviews, an FAQ and a contact form.</p>
+        <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Brand &amp; UI design</li></ul>
+        <div class="actions"><button class="link case-btn" type="button" data-case="case-nova">Read case study →</button><a class="link" href="https://raandev7-run-it.github.io/NOVA-CLEANING-COMPANY-pilot-project/" target="_blank" rel="noopener">Live demo ↗</a></div>
+      </div>
+    </article>
+
+    <article class="project reverse" id="p-todo">
+      <div class="gallery">
+        <div class="track">
+          <div class="slide"><img src="images/todo-1.jpg" alt="Focus timer and task list" loading="lazy"></div>
+          <div class="slide"><img src="images/todo-2.jpg" alt="Habit tracker with weekly and monthly views" loading="lazy"></div>
+          <div class="slide"><img src="images/todo-3.jpg" alt="Dark mode" loading="lazy"></div>
+          <div class="slide"><img src="images/todo-4.jpg" alt="Profile, accent colours and privacy settings" loading="lazy"></div>
+          <div class="slide phone"><img src="images/todo-5.jpg" alt="Mobile layout with bottom navigation" loading="lazy"></div>
+        </div>
+        <button class="arrow prev" type="button" aria-label="Previous">←</button>
+        <button class="arrow next" type="button" aria-label="Next">→</button>
+        <div class="dots"></div>
+      </div>
+      <div class="info">
+        <p class="num">02 / 03</p>
+        <h3>Cozy Sanctuary &amp; Cafe</h3>
+        <p class="type">Web App · UI/UX · Flask Back-End</p>
+        <p class="desc">A calm study-cafe web app: tasks, a Pomodoro focus timer, habit tracking, progress, and music from Spotify, with accounts and privacy settings.</p>
+        <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Flask</li></ul>
+        <div class="actions"><button class="link case-btn" type="button" data-case="case-todo">Read case study →</button></div>
+      </div>
+    </article>
+
+    <article class="project" id="p-skz">
+      <div class="gallery">
+        <div class="track">
+          <div class="slide"><img src="images/skz-1.jpg" alt="Homepage" loading="lazy"></div>
+          <div class="slide"><img src="images/skz-2.jpg" alt="Members page" loading="lazy"></div>
+          <div class="slide"><img src="images/skz-5.jpg" alt="Member profile page" loading="lazy"></div>
+          <div class="slide"><img src="images/skz-3.jpg" alt="STAY Memory matching game" loading="lazy"></div>
+          <div class="slide"><img src="images/skz-4.jpg" alt="Albums carousel" loading="lazy"></div>
+          <div class="slide phone"><img src="images/skz-6.jpg" alt="Mobile layout" loading="lazy"></div>
+        </div>
+        <button class="arrow prev" type="button" aria-label="Previous">←</button>
+        <button class="arrow next" type="button" aria-label="Next">→</button>
+        <div class="dots"></div>
+      </div>
+      <div class="info">
+        <p class="num">03 / 03</p>
+        <h3>SKZ Fan Website</h3>
+        <p class="type">Personal Project · UI/UX · Front-End</p>
+        <p class="desc">A fan-made interactive website exploring music, members, albums, and playful interactive elements.</p>
+        <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+        <div class="actions"><button class="link case-btn" type="button" data-case="case-skz">Read case study →</button><a class="link" href="https://raandev7-run-it.github.io/Skz/" target="_blank" rel="noopener">Live site ↗</a></div>
+      </div>
+    </article>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section alt">
+    <div class="about">
+      <div>
+        <p class="label">02 / About</p>
+        <h2>About me</h2>
+        <p>I'm a self-taught web developer and UI/UX designer interested in turning ideas into clear, responsive, and purposeful digital experiences.</p>
+        <p>I enjoy working across both sides of a project, from shaping the interface and user experience to building and refining the final website.</p>
+        <p>I'm still early in my journey. I learn by building real projects, and each one teaches me something new.</p>
+      </div>
+      <aside class="about-card"><dl class="facts">
+          <div><dt>Based in</dt><dd>Saudi Arabia</dd></div>
+          <div><dt>Focus</dt><dd>Web development · UI/UX</dd></div>
+          <div><dt>Learning</dt><dd>Back-end · Cybersecurity fundamentals</dd></div>
+        </dl></aside>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <p class="label">03 / Skills</p>
+    <h2>Skills &amp; tools</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Web development</h3>
+        <p>Layout and content design, building and testing.</p>
+        <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li><li>Flask</li></ul>
+      </div>
+      <div class="card">
+        <h3>Design</h3>
+        <p>Interfaces with a focus on clarity, usability and visual identity.</p>
+        <ul class="tags"><li>UI design</li><li>UX</li><li>Responsive design</li><li>Illustration</li></ul>
+      </div>
+      <div class="card">
+        <h3>Workflow</h3>
+        <p>Tools I use to build, manage and publish projects.</p>
+        <ul class="tags"><li>VS Code</li><li>Git</li><li>GitHub</li><li>Deployment</li><li>Hosting</li></ul>
+      </div>
+      <div class="card">
+        <h3>Learning</h3>
+        <p>What I'm exploring right now.</p>
+        <ul class="tags"><li>Back-end</li><li>PHP</li><li>Cybersecurity</li><li>Advanced UI/UX</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section">
+    <p class="label">04 / Services</p>
+    <h2>What I offer</h2>
+    <p class="intro">Clear starting prices in Saudi riyals (SAR). Each project is priced by its scope, features, content and timeline, and custom requests can be quoted separately.</p>
+
+    <h4 class="group">Design &amp; build</h4>
+    <div class="svc-grid">
+      <article class="svc featured">
+        <div class="svc-head"><h3>Business website</h3><span class="pop">Most popular</span></div>
+        <p class="svc-desc">A professional, responsive website that gives your business a clear online presence.</p>
+        <p class="svc-for"><b>Best for:</b> Businesses that need several pages</p>
+        <ul class="svc-list"><li>Custom responsive design</li><li>Up to 5 pages</li><li>Mobile optimization</li><li>Contact / WhatsApp integration</li><li>Deployment assistance</li></ul>
+        <div class="svc-foot"><p class="price"><small>from</small> 1,800 <small>SAR</small></p><a class="svc-cta" href="mailto:raan.dev7@gmail.com?subject=Project%3A%20Business%20website">Start this project →</a></div>
+      </article>
+      <article class="svc">
+        <div class="svc-head"><h3>Landing page</h3></div>
+        <p class="svc-desc">A focused one-page website built around one goal, product, service or campaign.</p>
+        <p class="svc-for"><b>Best for:</b> One offer or campaign</p>
+        <ul class="svc-list"><li>Custom one-page design</li><li>Responsive layout</li><li>Clear call-to-action</li><li>Contact section</li><li>Deployment assistance</li></ul>
+        <div class="svc-foot"><p class="price"><small>from</small> 800 <small>SAR</small></p><a class="svc-cta" href="mailto:raan.dev7@gmail.com?subject=Project%3A%20Landing%20page">Start this project →</a></div>
+      </article>
+      <article class="svc">
+        <div class="svc-head"><h3>Website redesign</h3></div>
+        <p class="svc-desc">A fresh look and better structure for a website you already have.</p>
+        <p class="svc-for"><b>Best for:</b> Sites that feel outdated or hard to use</p>
+        <ul class="svc-list"><li>Design audit</li><li>Visual redesign</li><li>Navigation improvements</li><li>Responsive improvements</li><li>Existing content restructuring</li></ul>
+        <div class="svc-foot"><p class="price"><small>from</small> 1,500 <small>SAR</small></p><a class="svc-cta" href="mailto:raan.dev7@gmail.com?subject=Project%3A%20Website%20redesign">Start this project →</a></div>
+      </article>
+      <article class="svc">
+        <div class="svc-head"><h3>UI/UX design</h3></div>
+        <p class="svc-desc">Screen and interface design focused on clarity, usability and visual consistency.</p>
+        <p class="svc-for"><b>Best for:</b> Ideas that need a design first</p>
+        <ul class="svc-list"><li>Page / screen design</li><li>Layout planning</li><li>Visual hierarchy</li><li>Responsive considerations</li><li>Design direction</li></ul>
+        <div class="svc-foot"><p class="price"><small>from</small> 700 <small>SAR</small></p><a class="svc-cta" href="mailto:raan.dev7@gmail.com?subject=Project%3A%20UI/UX%20design">Start this project →</a></div>
+      </article>
+    </div>
+
+    <h4 class="group">Launch &amp; support</h4>
+    <div class="addons">
+      <div class="addon"><div><h3>Deployment &amp; setup</h3><p>Connect your finished website to hosting and a domain so it can go live.</p></div><p class="price"><small>from</small> 300 <small>SAR</small></p><a class="svc-cta" href="mailto:raan.dev7@gmail.com?subject=Project%3A%20Deployment%20%26%20setup">Ask about this →</a></div>
+      <div class="addon"><div><h3>Website maintenance</h3><p>Small updates, content changes, fixes and ongoing support.</p></div><p class="price"><small>from</small> 150 <small>SAR / month</small></p><a class="svc-cta" href="mailto:raan.dev7@gmail.com?subject=Project%3A%20Website%20maintenance">Ask about this →</a></div>
+    </div>
+
+    <ol class="steps">
+      <li><b><span class="step-n">1</span>Tell me your idea</b><span>Send a short message about your goal.</span></li>
+      <li><b><span class="step-n">2</span>Get a clear quote</b><span>I reply with scope, timeline and price.</span></li>
+      <li><b><span class="step-n">3</span>Build and launch</b><span>I design, build and help you go live.</span></li>
+    </ol>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <p class="label">05 / Contact</p>
+    <h2>Let's build something.</h2>
+    <p class="intro">Have a project in mind, need a redesign, or just want to talk about an idea? I'd love to hear from you.</p>
+    <a class="btn btn-solid" href="mailto:raan.dev7@gmail.com">raan.dev7@gmail.com</a>
+    <p class="links">
+      <a href="https://github.com/raandev7-run-it" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/rania-al-yatim-42b076452" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </p>
+  </section>
+
+  </main>
+
+  <footer>
+    <span>© 2026 Rania</span>
+    <a href="#hero">Back to top ↑</a>
+  </footer>
+
+<dialog class="case" id="case-nova" aria-labelledby="case-nova-t">
+  <button class="close" type="button" aria-label="Close case study">✕ Close</button>
+  <p class="label">Case study · 01</p>
+  <h2 id="case-nova-t">Cleaning Company (NOVA)</h2>
+  <p class="lead">A bilingual website for a fictional cleaning company, designed so a family can get a price and ask for a visit without needing technical details.</p>
+  <dl class="meta"><div><dt>Role</dt><dd>Concept, art direction, design, content and testing</dd></div><div><dt>Type</dt><dd>Front-end website · Arabic + English</dd></div><div><dt>Tools</dt><dd>HTML · CSS · JavaScript</dd></div><div><dt>Status</dt><dd>Pilot project (sample content and prices)</dd></div></dl>
+  <p class="case-link"><a class="link" href="https://raandev7-run-it.github.io/NOVA-CLEANING-COMPANY-pilot-project/" target="_blank" rel="noopener">Visit the live site ↗</a></p>
+  <div class="case-shots" data-project="p-nova"></div>
+  <section class="case-block"><h3>The idea</h3><p>I wanted a cleaning company website that feels friendly and clear instead of corporate. A customer mainly needs three things: a price, a reason to trust the company, and an easy way to get in touch.</p></section>
+  <section class="case-block"><h3>What I built</h3><ul><li>A short <b>welcome screen</b> with the logo when the page opens.</li><li>A <b>price calculator</b> with two modes: by <b>rooms</b> (+ / − counters) or by <b>area</b> (preset sizes and a slider), plus the cleaning type. It shows a price range, and <b>Book at this price</b> fills the contact message for you.</li><li>A <b>services</b> section with six services, each with details, a checklist, a starting price and a button that sends it to the calculator.</li><li>A <b>how it works</b> timeline that fills in as you scroll.</li><li>A <b>before / after</b> slider that shows itself once, and <b>numbers that count up</b> in the about section.</li><li>A customer <b>reviews</b> deck (sample reviews) with a rating summary. You can swipe, drag, use the keyboard, or let it play.</li><li>An <b>FAQ</b> with smooth accordion animations and a floating shortcut button.</li><li>A <b>contact form</b> with service chips, validation with a shake animation, an animated success message, and click-to-copy for the phone and email.</li><li>A <b>scroll progress bar</b>, a highlighted menu link for the current section, and a background colour that changes from section to section.</li><li><b>Glass cards</b> with hover effects: a soft glow that follows the cursor and a slight tilt.</li><li>An <b>Arabic (right-to-left)</b> and <b>English (left-to-right)</b> version with one switch.</li><li>A responsive layout that also respects the "reduce motion" setting.</li></ul></section>
+  <section class="case-block"><h3>Design decisions</h3><ul><li>The brand starts from the logo: dark navy with cream, and gold used only for buttons and highlights.</li><li>Glass-style cards over a soft background whose colour changes slightly from section to section.</li><li>Photos act as section labels, so each part of the page is easy to recognise.</li><li>I kept the page focused on the customer journey and left out extra effects that did not help it.</li></ul></section>
+  <section class="case-block"><h3>How it works</h3><p>Plain HTML, CSS and JavaScript with no frameworks. The calculator updates the price as you change the numbers. The language switch uses a list of translated texts and flips the page direction between right-to-left and left-to-right. The reviews, FAQ and slider are small JavaScript components.</p></section>
+  <section class="case-block"><h3>What I learned</h3><ul><li>Designing one layout that works in two reading directions.</li><li>Giving users two ways to answer the same question (rooms or area) removes friction.</li><li>Keeping a page simple makes it easier to build, test and improve.</li></ul></section>
+  <section class="case-block"><h3>Next steps</h3><ul><li>Connect the contact form to WhatsApp or email.</li><li>Replace sample reviews and prices with real ones.</li><li>Test on more phones and run an accessibility check.</li></ul></section>
+</dialog>
+<dialog class="case" id="case-todo" aria-labelledby="case-todo-t">
+  <button class="close" type="button" aria-label="Close case study">✕ Close</button>
+  <p class="label">Case study · 02</p>
+  <h2 id="case-todo-t">Cozy Sanctuary & Cafe</h2>
+  <p class="lead">A quiet study-cafe style web app that puts a focus timer, a small task list, habits and progress in one calm place.</p>
+  <dl class="meta"><div><dt>Role</dt><dd>Concept, design direction and testing</dd></div><div><dt>Type</dt><dd>Web app · Front-end + Flask back-end</dd></div><div><dt>Tools</dt><dd>HTML · CSS · JavaScript · Python · Flask · SQLite</dd></div><div><dt>Status</dt><dd>Personal project</dd></div></dl>
+  <div class="case-shots" data-project="p-todo"></div>
+  <section class="case-block"><h3>The idea</h3><p>Most productivity apps feel loud. I wanted something that makes starting feel small: one task, one focus block, a soft message instead of pressure.</p></section>
+  <section class="case-block"><h3>What it does</h3><ul><li><b>Focus</b>: Pomodoro timer with focus, short break and long break, a live clock with several clock styles, and a gentle "let your eyes rest" tip when a block ends.</li><li><b>Tasks</b>: add tasks with a colour, an optional note and a checklist, and show or hide the finished ones.</li><li><b>Music</b>: save Spotify playlist, album or track links with a name and play them in the embedded player.</li><li><b>Habits</b>: weekly rhythm, monthly calendar, daily check-ins and streaks.</li><li><b>Progress</b>: a 12-week activity map, focus minutes per day, task and habit totals, and the colours of the tasks you completed.</li><li><b>Level and XP</b> that reward small wins.</li><li><b>Community</b>: an optional feed. Profile, to-do list and habit tracker can each be made public or kept private.</li><li><b>Profile</b>: short bio, picture and an accent colour from several colour families.</li><li><b>Settings</b>: session lengths, end-of-block sound, motion, dark mode and six colour atmospheres (Cozy neutral, Space, Forest, Christmas, Ocean, Cotton candy).</li><li>A responsive layout: the sidebar becomes a bottom navigation bar on phones.</li></ul></section>
+  <section class="case-block"><h3>Design decisions</h3><ul><li>Soft peach and cream colours, rounded cards and gentle wording to keep the mood calm.</li><li>One accent colour that the user can change, six colour atmospheres and a dark mode for night study.</li><li>Privacy by default: profile, tasks and habits are private until the user chooses to share them.</li><li>Small defaults and kind messages instead of streak pressure ("a missed day is just a day").</li></ul></section>
+  <section class="case-block"><h3>How it works</h3><p>A Flask back-end with a SQLite database. Accounts use hashed passwords (bcrypt), session tokens and CSRF protection. The app state is saved through a small JSON API, and there are automated tests for sign-up, sign-in, private state and sign-out.</p></section>
+  <section class="case-block"><h3>What I learned</h3><ul><li>How a front-end talks to a back-end through routes and JSON.</li><li>Why passwords are hashed and what CSRF protection is for.</li><li>How much a calm tone and small defaults change how a tool feels.</li></ul></section>
+  <section class="case-block"><h3>Next steps</h3><ul><li>Add reminders and a weekly summary.</li><li>Let users pick a time of day for focus blocks.</li><li>More tests for the habit and progress features.</li></ul></section>
+</dialog>
+<dialog class="case" id="case-skz" aria-labelledby="case-skz-t">
+  <button class="close" type="button" aria-label="Close case study">✕ Close</button>
+  <p class="label">Case study · 03</p>
+  <h2 id="case-skz-t">SKZ Fan Website</h2>
+  <p class="lead">A fan-made, interactive website about a favourite band, with a members section, album carousel and a memory game.</p>
+  <dl class="meta"><div><dt>Role</dt><dd>Concept, design direction and testing</dd></div><div><dt>Type</dt><dd>Personal project · Static website</dd></div><div><dt>Tools</dt><dd>HTML · CSS · JavaScript</dd></div><div><dt>Status</dt><dd>Personal project</dd></div></dl>
+  <p class="case-link"><a class="link" href="https://raandev7-run-it.github.io/Skz/" target="_blank" rel="noopener">Visit the live site ↗</a></p>
+  <div class="case-shots" data-project="p-skz"></div>
+  <section class="case-block"><h3>The idea</h3><p>I wanted to practise building a full multi-page site around something I enjoy: a clear structure, a strong visual mood, and a few playful interactions.</p></section>
+  <section class="case-block"><h3>What I built</h3><ul><li>A hero section with the latest album and quick facts (debut year, members, chart position, fandom).</li><li>A <b>members</b> carousel you can drag, scroll or click, with a profile page for each of the eight members: personal info cards, <b>fun facts</b> with quotes, solo works with Spotify and YouTube buttons, and a back link.</li><li>A members page grouped by unit (3RACHA, Dance Racha, Vocal Racha), each with a short description.</li><li>An <b>albums</b> carousel that loops continuously, with the <b>full release history</b> from 2026 back to 2017, labelled by type (single, mini album, Japanese EP and more). Each cover links out to listen.</li><li><b>STAY Memory</b>, a card matching game with eight pairs, a moves counter and a shuffle button.</li><li>A theme toggle and a full-screen mobile menu.</li></ul></section>
+  <section class="case-block"><h3>Design decisions</h3><ul><li>A dark background with a red-pink accent to match the band's energy.</li><li>Bold display type for headings and a monospace font for small details.</li><li>Large photos and generous spacing so the content leads.</li><li>The same navigation on every page so it is easy to move between members.</li></ul></section>
+  <section class="case-block"><h3>How it works</h3><p>Plain HTML, CSS and JavaScript. The carousels use pointer, wheel and touch events and a small animation loop, and the album cards are duplicated by JavaScript so the loop never ends without making the HTML twice as long. The theme toggle changes CSS variables from JavaScript. The memory game builds its cards from a list, shuffles them and compares pairs.</p></section>
+  <section class="case-block"><h3>What I learned</h3><ul><li>Building multi-page layouts that stay consistent through shared CSS.</li><li>Handling pointer and touch input for carousels.</li><li>Planning images so the page stays fast.</li></ul></section>
+  <section class="case-block"><h3>Next steps</h3><ul><li>Resize and compress the photos to speed up loading.</li><li>Merge the repeated member-page code into a single template.</li><li>Add keyboard controls to the carousels.</li></ul></section>
+</dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
